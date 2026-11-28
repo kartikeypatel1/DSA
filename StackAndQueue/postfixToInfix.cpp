@@ -14,8 +14,6 @@ char postfixToInfix(string s){
             char t2=st.top();
             char result='('+t2+s[i]+t1+')';
             st.push(result);
-
-
         }
         i++;
     }
